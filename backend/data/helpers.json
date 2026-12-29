@@ -1,0 +1,62 @@
+[
+  {
+    "id": "sample-mechanic",
+    "name": "Sharma Auto Repair",
+    "type": "Mechanic",
+    "phone": "",
+    "place": "Near Jewar, Yamuna Expressway",
+    "lat": 28.172,
+    "lng": 77.558,
+    "sample": true
+  },
+  {
+    "id": "sample-pump",
+    "name": "Expressway Petrol Pump",
+    "type": "Petrol pump",
+    "phone": "",
+    "place": "Yamuna Expressway",
+    "lat": 28.19,
+    "lng": 77.575,
+    "sample": true
+  },
+  {
+    "id": "sample-patrol",
+    "name": "UP 112 / Expressway Patrol",
+    "type": "UP 112 / expressway patrol",
+    "phone": "112",
+    "place": "Yamuna Expressway",
+    "lat": 28.15,
+    "lng": 77.53,
+    "sample": true
+  },
+  {
+    "id": "sample-dhaba",
+    "name": "Highway Dhaba and Washroom",
+    "type": "Dhaba",
+    "phone": "",
+    "place": "Yamuna Expressway",
+    "lat": 28.14,
+    "lng": 77.585,
+    "sample": true
+  },
+  {
+    "id": "sample-rest",
+    "name": "Truck Rest Stop",
+    "type": "Truck rest stop",
+    "phone": "",
+    "place": "Yamuna Expressway",
+    "lat": 28.205,
+    "lng": 77.52,
+    "sample": true
+  },
+  {
+    "id": "sample-towing",
+    "name": "City Towing Service",
+    "type": "Towing",
+    "phone": "",
+    "place": "Near Yamuna Expressway",
+    "lat": 28.12,
+    "lng": 77.5,
+    "sample": true
+  }
+]

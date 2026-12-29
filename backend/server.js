@@ -1,0 +1,17 @@
+"use strict";
+require("dotenv").config();
+const express = require("express");
+const cors = require("cors");
+const sosRoutes = require("./routes/sos");
+const helperRoutes = require("./routes/helpers");
+const reminderRoutes = require("./routes/reminders");
+const app = express();
+app.use(cors({ origin: process.env.FRONTEND_ORIGIN ? process.env.FRONTEND_ORIGIN.split(",").map(x => x.trim()) : true }));
+app.use(express.json({ limit: "32kb" }));
+app.get("/api/health", (_req, res) => res.json({ ok: true, service: "Maverick API" }));
+app.use("/api/sos", sosRoutes);
+app.use("/api/helpers", helperRoutes);
+app.use("/api/reminders", reminderRoutes);
+app.use((err, _req, res, _next) => res.status(400).json({ error: "Invalid request", details: err.message }));
+const port = Number(process.env.PORT) || 3000;
+app.listen(port, () => console.log(`Maverick API listening on http://localhost:${port}`));
